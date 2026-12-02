@@ -4,5 +4,6 @@ mpl_axes_aligner
 netCDF4
 numpy
 pandas
+ReSubPlot==1.0.1
 scipy
 seaborn

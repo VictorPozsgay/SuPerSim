@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "SuPerSim"
-version = "1.2.0"
+version = "1.2.1"
 authors = [
     {name = "Victor Pozsgay", email = "victorpozsgay@cunet.carleton.ca"},
 ]
@@ -12,6 +12,17 @@ description = "Summary statistics and plots for ensemble Permafrost Simulations"
 readme = "README.md"
 requires-python = ">=3.7"
 license = {file = "LICENSE"}
+dependencies = [
+    "cmasher",
+    "matplotlib",
+    "mpl_axes_aligner",
+    "netCDF4",
+    "numpy",
+    "pandas",
+    "ReSubPlot==1.0.1",
+    "scipy",
+    "seaborn",
+]
 classifiers = [
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
